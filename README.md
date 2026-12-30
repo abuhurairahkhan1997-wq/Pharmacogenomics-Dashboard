@@ -2,7 +2,9 @@
 
 Some medicines work differently depending on a person's genes. This dashboard shows which medicines have guidance about that, and what three organisations (CPIC, DPWG and the FDA) ask for.
 
-**Live dashboard:** Not published yet
+**Live dashboard:** https://pathan-pharmacogenomics-dashboard.netlify.app/
+
+**Backup link:** https://abuhurairahkhan1997-wq.github.io/Pharmacogenomics-Dashboard/
 
 **For education only. It is not medical advice.**
 
