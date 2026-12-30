@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genes and Medicines: Pharmacogenomics Dashboard</title>
+<meta name="description" content="Which medicines have gene-based prescribing guidance, and what CPIC, DPWG and the FDA each ask for. For education only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23173a4f'/%3E%3Cpath d='M5 3c0 5 6 5 6 10M11 3c0 5-6 5-6 10M6 5h4M6 11h4' stroke='%23fff' stroke-width='1.3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="title">
+      <h1>Genes and medicines</h1>
+      <button type="button" id="theme">Dark mode</button>
+    </div>
+    <p>Some medicines work differently depending on a person's genes. This page shows which medicines have guidance about that, and what three organisations ask for.</p>
+    <nav aria-label="Pages">
+      <a href="#overview">Overview</a>
+      <a href="#pairs">Genes and medicines</a>
+      <a href="#results">By genetic result</a>
+      <a href="#about">About the data</a>
+    </nav>
+  </div>
+</header>
+
+<p class="warning wrap"><strong>For education only.</strong> This is a student project and not medical advice. Never change a medicine because of this page. Ask a doctor or pharmacist.</p>
+
+<main id="main" class="wrap">
+  <form class="filters" id="filters" aria-label="Filters">
+    <label class="wide-field">Search <input type="search" id="f-search" placeholder="Gene or medicine" autocomplete="off"></label>
+    <label>Gene <select id="f-gene"><option value="">All genes</option></select></label>
+    <label>Organisation <select id="f-org"><option value="">Any</option><option>CPIC</option><option>DPWG</option><option>FDA</option></select></label>
+    <label>What it asks for <select id="f-change"><option value="">Anything</option><option value="dose">Dose</option><option value="drug">Another medicine</option><option value="other">Other advice</option><option value="none">No change flagged</option></select></label>
+    <label>CPIC strength <select id="f-strength"><option value="">Any</option><option>Strong</option><option>Moderate</option><option>Optional</option></select></label>
+    <button type="button" id="reset">Reset filters</button>
+  </form>
+  <p class="status" id="status" role="status"></p>
+
+  <!-- ===== Overview ===== -->
+  <section id="v-overview" aria-label="Overview">
+    <div class="kpis">
+      <div class="main"><h2>Gene and medicine pairs</h2><p id="k-pairs"></p></div>
+      <div><h2>Medicines</h2><p id="k-drugs"></p></div>
+      <div><h2>Genes</h2><p id="k-genes"></p></div>
+      <div><h2>Pairs that ask for a change</h2><p id="k-change"></p></div>
+      <div><h2>Covered by all three</h2><p id="k-three"></p></div>
+    </div>
+    <div class="grid">
+      <section class="card" id="c-coverage"><h2>Who gives guidance</h2><p class="note"></p><div class="chart"></div></section>
+      <section class="card" id="c-genes"><h2>Genes linked to the most medicines</h2><p class="note"></p><div class="chart"></div><p class="hint">Select a gene to see its medicines.</p></section>
+      <section class="card wide" id="c-changes"><h2>What each organisation asks for</h2><p class="note"></p><div class="chart trio"></div><p class="hint">One pair can ask for more than one thing, so the bars can add up to more than 100%.</p></section>
+      <section class="card" id="c-strength"><h2>How strongly CPIC asks for a change</h2><p class="note"></p><div class="chart"></div><p class="hint">Only CPIC grades are shown. DPWG and FDA records here have no such grade.</p></section>
+      <section class="card" id="c-agree"><h2>Do CPIC and DPWG agree?</h2><p class="note"></p><div class="chart"></div><div id="differ"></div></section>
+    </div>
+  </section>
+
+  <!-- ===== Pairs ===== -->
+  <section id="v-pairs" aria-label="Genes and medicines" hidden>
+    <div class="card">
+      <div class="card-top">
+        <div><h2>Genes and medicines</h2><p class="note">Select a row to read the guidance.</p></div>
+        <div class="tools"><label>Sort by <select id="sort"><option value="gene">Gene</option><option value="drug">Medicine</option><option value="orgs">Most organisations</option></select></label>
+        <button type="button" id="export">Download these rows (CSV)</button></div>
+      </div>
+      <table class="pairs" id="t-pairs"></table>
+      <p class="empty" id="no-pairs" hidden>No pairs match these filters. Try removing one.</p>
+      <button type="button" class="more" id="more"></button>
+    </div>
+    <p class="key"><strong>What the labels mean.</strong> "No change flagged" means the source marks no change of dose or medicine. "Gene named only" means the document mentions the gene, but its guidance is recorded under another gene, or not at all.</p>
+  </section>
+
+  <!-- ===== By genetic result ===== -->
+  <section id="v-results" aria-label="By genetic result" hidden>
+    <div class="card">
+      <h2>What guidance exists for one genetic result?</h2>
+      <p class="note">Choose a gene, then a result. The table lists every medicine with guidance for it.</p>
+      <div class="pick">
+        <label>Gene <select id="r-gene"></select></label>
+        <label>Genetic result <select id="r-label"></select></label>
+      </div>
+      <p class="answer" id="r-answer" role="status"></p>
+      <table class="pairs" id="t-results"></table>
+    </div>
+    <div class="card" id="c-alleles"><h2></h2><p class="note"></p><div class="chart"></div></div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="v-about" class="about" aria-label="About the data" hidden>
+    <div class="card">
+      <h2>The three organisations</h2>
+      <dl>
+        <dt><i class="dot CPIC"></i> CPIC</dt><dd>Clinical Pharmacogenetics Implementation Consortium. An international group that writes guidelines for using genetic test results.</dd>
+        <dt><i class="dot DPWG"></i> DPWG</dt><dd>Dutch Pharmacogenetics Working Group. Writes guidelines for the Netherlands.</dd>
+        <dt><i class="dot FDA"></i> FDA</dt><dd>US Food and Drug Administration. Two kinds of document are included: medicine labels, and its table of pharmacogenetic associations.</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h2>How things are counted</h2>
+      <dl>
+        <dt>Pair</dt><dd>One gene and one medicine, counted once, however many documents mention them.</dd>
+        <dt>Asks for a change</dt><dd>The source marks at least one piece of guidance with dosing information, an alternative medicine or other advice. These marks come from the source's curators, not from this project.</dd>
+        <dt>CPIC strength</dt><dd>The strongest grade given to guidance that asks for a change. Grades for "use the standard dose" are not counted.</dd>
+        <dt>Agreement</dt><dd>For the same gene, medicine and genetic result, whether both organisations mark a change. It does not compare the wording or the size of a dose. Guidance that needs two genes is left out.</dd>
+        <dt>Activity score</dt><dd>A number some genes use in place of a name. Scores are shown under the matching name, such as Poor Metabolizer.</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h2>Limits</h2>
+      <ul>
+        <li>This is a snapshot from <span id="a-date"></span>. Guidelines change.</li>
+        <li>More pairs does not mean more importance. A gene can have many pairs because it has been studied more.</li>
+        <li>The page does not show how common each genetic result is, or how much it changes a person's risk.</li>
+        <li>The three organisations have different aims, so a difference between them is not an error.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Source and licence</h2>
+      <p>Guidance: CPIC, DPWG and FDA annotations by <a href="https://www.clinpgx.org">ClinPGx (PharmGKB)</a>, taken from the <a href="https://github.com/PharmGKB/PharmCAT">PharmCAT</a> repository, version <span id="a-commit"></span>. ClinPGx data is shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, so the data files here have the same licence. The guidance was grouped and relabelled for this page.</p>
+      <p>From <span id="a-rows"></span> source rows, <span id="a-removed"></span> were left out because they are instructions for software users, and identical guidance was grouped into <span id="a-lines"></span> pieces.</p>
+      <p>CPIC, DPWG, the FDA and ClinPGx did not make or approve this page.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><p>Built by <strong>Pathan Abu Hurairah Rahman</strong>, MSc Bioinformatics, with help from AI assistants.</p></footer>
+
+<dialog id="detail" aria-labelledby="d-title">
+  <div class="d-top"><div><h2 id="d-title"></h2><p id="d-sum"></p></div><button type="button" id="d-close">Close</button></div>
+  <label class="d-pick">Show guidance for <select id="d-label"></select></label>
+  <div id="d-body"></div>
+</dialog>
+
+<script src="data/pgx_data.js"></script>
+<script src="assets/metrics.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

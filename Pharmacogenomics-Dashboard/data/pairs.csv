@@ -1,0 +1,256 @@
+gene,drug,CPIC,DPWG,FDA
+ABCG2,allopurinol,Not covered,Dose,Not covered
+ABCG2,rosuvastatin,Dose; Another medicine; Other advice,Not covered,Not covered
+APOE,aducanumab,Not covered,Not covered,Other advice
+APOE,donanemab,Not covered,Not covered,Other advice
+APOE,lecanemab,Not covered,Not covered,Other advice
+BCHE,oxymetazoline and tetracaine,Not covered,Not covered,Gene named only
+BCHE,succinylcholine,Not covered,Not covered,Gene named only
+CACNA1S,desflurane,Another medicine; Other advice,Not covered,Another medicine
+CACNA1S,enflurane,Another medicine; Other advice,Not covered,Not covered
+CACNA1S,halothane,Another medicine; Other advice,Not covered,Not covered
+CACNA1S,isoflurane,Another medicine; Other advice,Not covered,Another medicine
+CACNA1S,methoxyflurane,Another medicine; Other advice,Not covered,Not covered
+CACNA1S,sevoflurane,Another medicine; Other advice,Not covered,Another medicine
+CACNA1S,succinylcholine,Another medicine; Other advice,Not covered,Another medicine; Other advice
+CFTR,ivacaftor,Another medicine,Not covered,No change flagged
+CYB5R3,articaine / epinephrine,Not covered,Not covered,Gene named only
+CYB5R3,bupivacaine,Not covered,Not covered,Gene named only
+CYB5R3,lidocaine / prilocaine,Not covered,Not covered,Gene named only
+CYB5R3,oxymetazoline and tetracaine,Not covered,Not covered,Gene named only
+CYB5R3,ropivacaine,Not covered,Not covered,Gene named only
+CYB5R3,sodium nitrite,Not covered,Not covered,Gene named only
+CYP2B6,efavirenz,Dose,Dose,Other advice
+CYP2B6,sertraline,Dose; Another medicine,Not covered,Not covered
+CYP2C19,abrocitinib,Not covered,Not covered,Dose
+CYP2C19,amitriptyline,Dose; Another medicine,Not covered,Not covered
+CYP2C19,belzutifan,Not covered,Not covered,Other advice
+CYP2C19,brivaracetam,Not covered,Not covered,Dose
+CYP2C19,carisoprodol,Not covered,Not covered,Other advice
+CYP2C19,citalopram,Dose; Another medicine,Dose,Dose
+CYP2C19,clobazam,Not covered,Not covered,Dose
+CYP2C19,clomipramine,Dose; Another medicine,Another medicine,Not covered
+CYP2C19,clopidogrel,Another medicine,Dose; Another medicine; Other advice,Another medicine
+CYP2C19,dexlansoprazole,Dose,Not covered,No change flagged
+CYP2C19,diazepam,Not covered,Not covered,No change flagged
+CYP2C19,doxepin,Dose; Another medicine,Not covered,Dose; Other advice
+CYP2C19,escitalopram,Dose; Another medicine,Dose; Another medicine,No change flagged
+CYP2C19,esomeprazole,Not covered,Not covered,No change flagged
+CYP2C19,flibanserin,Not covered,Not covered,Other advice
+CYP2C19,imipramine,Dose; Another medicine,Dose; Another medicine; Other advice,Not covered
+CYP2C19,lansoprazole,Dose,Dose; Other advice,No change flagged
+CYP2C19,mavacamten,Not covered,Dose; Another medicine,Other advice
+CYP2C19,omeprazole,Dose,Dose; Other advice,No change flagged
+CYP2C19,pantoprazole,Dose,Dose; Other advice,Dose
+CYP2C19,rabeprazole,Not covered,Not covered,No change flagged
+CYP2C19,sertraline,Dose; Another medicine,Dose,Not covered
+CYP2C19,trimipramine,Dose; Another medicine,Not covered,Not covered
+CYP2C19,voriconazole,Dose; Another medicine; Other advice,Dose; Other advice,Other advice
+CYP2C9,aficamten,Not covered,Not covered,Other advice
+CYP2C9,avatrombopag,Not covered,Not covered,No change flagged
+CYP2C9,celecoxib,Dose; Another medicine,Not covered,Dose; Another medicine
+CYP2C9,deuruxolitinib,Not covered,Not covered,Another medicine
+CYP2C9,dronabinol,Not covered,Not covered,Other advice
+CYP2C9,erdafitinib,Not covered,Not covered,Other advice
+CYP2C9,etrasimod,Not covered,Not covered,Other advice
+CYP2C9,flurbiprofen,Dose; Another medicine,Not covered,Dose
+CYP2C9,fluvastatin,Dose; Another medicine; Other advice,Not covered,Not covered
+CYP2C9,fosphenytoin,Dose; Another medicine; Other advice,Not covered,Dose; Another medicine
+CYP2C9,ibuprofen,Dose; Another medicine,Not covered,No change flagged
+CYP2C9,lesinurad,Not covered,Not covered,Other advice
+CYP2C9,lornoxicam,Dose; Another medicine,Not covered,Not covered
+CYP2C9,meloxicam,Dose; Another medicine,Not covered,Dose; Other advice
+CYP2C9,nateglinide,Not covered,Not covered,Dose; Other advice
+CYP2C9,phenytoin,Dose; Another medicine; Other advice,Dose; Other advice,Dose; Another medicine
+CYP2C9,piroxicam,Another medicine,Not covered,Dose
+CYP2C9,seladelpar,Not covered,Not covered,Other advice
+CYP2C9,siponimod,Not covered,Dose; Another medicine,Dose; Another medicine
+CYP2C9,tenoxicam,Another medicine,Not covered,Not covered
+CYP2C9,warfarin,Dose,Dose,Dose; Other advice
+CYP2D6,acetaminophen / caffeine / dihydrocodeine,Not covered,Not covered,Another medicine
+CYP2D6,amitriptyline,Dose; Another medicine,Dose; Another medicine; Other advice,No change flagged
+CYP2D6,amoxapine,Not covered,Not covered,No change flagged
+CYP2D6,amphetamine,Not covered,Not covered,Dose
+CYP2D6,aripiprazole,Not covered,Dose,Dose; Other advice
+CYP2D6,aripiprazole lauroxil,Not covered,Not covered,Dose; Another medicine
+CYP2D6,atomoxetine,Dose,Dose; Another medicine; Other advice,Dose
+CYP2D6,brexpiprazole,Not covered,Dose,Dose
+CYP2D6,carvedilol,Not covered,Not covered,Other advice
+CYP2D6,cevimeline,Not covered,Not covered,Other advice
+CYP2D6,clomipramine,Dose; Another medicine,Dose; Another medicine; Other advice,No change flagged
+CYP2D6,clozapine,Not covered,Not covered,Dose
+CYP2D6,codeine,Another medicine; Other advice,Dose; Another medicine; Other advice,Another medicine; Other advice
+CYP2D6,darifenacin,Not covered,Not covered,No change flagged
+CYP2D6,desipramine,Dose; Another medicine,Not covered,No change flagged
+CYP2D6,deutetrabenazine,Not covered,Not covered,Dose
+CYP2D6,dextromethorphan / quinidine,Not covered,Not covered,Other advice
+CYP2D6,dextromethorphan hydrobromide / bupropion hydrochloride,Not covered,Not covered,Dose; Other advice
+CYP2D6,donepezil,Not covered,Not covered,No change flagged
+CYP2D6,doxepin,Dose; Another medicine,Dose; Another medicine; Other advice,Dose; Other advice
+CYP2D6,eliglustat,Not covered,Dose; Another medicine; Other advice,Dose; Other advice
+CYP2D6,fesoterodine,Not covered,Not covered,No change flagged
+CYP2D6,flecainide,Not covered,Dose; Another medicine; Other advice,No change flagged
+CYP2D6,fluoxetine,Not covered,Not covered,Other advice
+CYP2D6,fluoxetine / olanzapine,Not covered,Not covered,Other advice
+CYP2D6,fluvoxamine,Dose; Another medicine,Not covered,Other advice
+CYP2D6,galantamine,Not covered,Not covered,Other advice
+CYP2D6,gefitinib,Not covered,Dose; Another medicine; Other advice,Other advice
+CYP2D6,haloperidol,Not covered,Dose; Another medicine,Not covered
+CYP2D6,hydrocodone,Other advice,Not covered,Not covered
+CYP2D6,iloperidone,Not covered,Not covered,Dose
+CYP2D6,imipramine,Dose; Another medicine,Dose; Another medicine; Other advice,No change flagged
+CYP2D6,lofexidine,Not covered,Not covered,Other advice
+CYP2D6,meclizine,Not covered,Not covered,Other advice
+CYP2D6,metoclopramide,Not covered,Not covered,Dose
+CYP2D6,metoprolol,Another medicine; Other advice,Dose; Another medicine,No change flagged
+CYP2D6,milsaperidone,Not covered,Not covered,Dose
+CYP2D6,mirabegron,Not covered,Not covered,No change flagged
+CYP2D6,nebivolol,Not covered,Not covered,No change flagged
+CYP2D6,nortriptyline,Dose; Another medicine,Dose; Another medicine; Other advice,No change flagged
+CYP2D6,oliceridine,Not covered,Not covered,Dose; Other advice
+CYP2D6,ondansetron,Another medicine,Not covered,Not covered
+CYP2D6,paroxetine,Dose; Another medicine,Another medicine,No change flagged
+CYP2D6,perphenazine,Not covered,Not covered,Other advice
+CYP2D6,pimozide,Not covered,Dose,Dose
+CYP2D6,pitolisant,Not covered,Not covered,Dose
+CYP2D6,primaquine,Not covered,Not covered,Another medicine; Other advice
+CYP2D6,propafenone,Not covered,Dose; Another medicine; Other advice,Another medicine
+CYP2D6,propranolol,Not covered,Not covered,No change flagged
+CYP2D6,protriptyline,Not covered,Not covered,No change flagged
+CYP2D6,risperidone,Not covered,Dose; Another medicine,No change flagged
+CYP2D6,tamoxifen,Dose; Another medicine; Other advice,Dose; Another medicine,No change flagged
+CYP2D6,tamsulosin,Not covered,Not covered,Other advice
+CYP2D6,tetrabenazine,Not covered,Not covered,Dose
+CYP2D6,thioridazine,Not covered,Not covered,Another medicine
+CYP2D6,tolterodine,Not covered,Not covered,Other advice
+CYP2D6,tramadol,Another medicine; Other advice,Dose; Another medicine; Other advice,Another medicine; Other advice
+CYP2D6,trimipramine,Dose; Another medicine,Not covered,No change flagged
+CYP2D6,tropisetron,Another medicine,Not covered,Not covered
+CYP2D6,valbenazine,Not covered,Not covered,Dose
+CYP2D6,venlafaxine,Another medicine,Dose; Another medicine,Dose
+CYP2D6,viloxazine,Not covered,Not covered,No change flagged
+CYP2D6,vortioxetine,Dose; Another medicine,Not covered,Dose
+CYP2D6,xanomeline / trospium,Not covered,Not covered,Other advice
+CYP2D6,zuclopenthixol,Not covered,Dose,Not covered
+CYP3A4,quetiapine,Not covered,Dose; Another medicine,Not covered
+CYP3A5,tacrolimus,Dose,Dose,Dose
+CYP4F2,warfarin,Dose,Not covered,Not covered
+DPYD,capecitabine,Dose; Another medicine,Dose; Another medicine; Other advice,Dose; Another medicine; Other advice
+DPYD,flucytosine,Not covered,Another medicine; Other advice,Another medicine
+DPYD,fluorouracil,Dose; Another medicine,Dose; Another medicine; Other advice,Another medicine; Other advice
+DPYD,tegafur,Not covered,Dose; Another medicine,Not covered
+F2,avatrombopag,Not covered,Not covered,Other advice
+F2,lusutrombopag,Not covered,Not covered,Other advice
+F5,avatrombopag,Not covered,Not covered,Other advice
+F5,eltrombopag,Not covered,Not covered,Other advice
+F5,ethinyl estradiol / norelgestromin,Not covered,Not covered,Another medicine
+F5,lusutrombopag,Not covered,Not covered,Other advice
+F5,relugolix / estradiol / norethindrone acetate,Not covered,Not covered,Another medicine
+G6PD,articaine / epinephrine,Not covered,Not covered,Other advice
+G6PD,"Ascorbic acid (vitamin C), combinations",Not covered,Not covered,Gene named only
+G6PD,bupivacaine,Not covered,Not covered,Other advice
+G6PD,chloroquine,Not covered,Not covered,Other advice
+G6PD,chlorpropamide,Not covered,Not covered,Another medicine; Other advice
+G6PD,dabrafenib,Not covered,Not covered,Other advice
+G6PD,dapsone,Another medicine; Other advice,Not covered,Other advice
+G6PD,flutamide,Not covered,Not covered,Other advice
+G6PD,glimepiride,Not covered,Not covered,Another medicine; Other advice
+G6PD,glipizide,Not covered,Not covered,Another medicine; Other advice
+G6PD,glyburide,Not covered,Not covered,Another medicine; Other advice
+G6PD,hydroxychloroquine,Not covered,Not covered,Other advice
+G6PD,lidocaine / prilocaine,Not covered,Not covered,Other advice
+G6PD,lidocaine and tetracaine,Not covered,Not covered,Other advice
+G6PD,mepivacaine,Not covered,Not covered,Other advice
+G6PD,methylene blue,Another medicine; Other advice,Not covered,Another medicine
+G6PD,moviprep,Not covered,Not covered,Other advice
+G6PD,nalidixic acid,Not covered,Not covered,Other advice
+G6PD,nitrofurantoin,Another medicine; Other advice,Not covered,Another medicine
+G6PD,oxymetazoline and tetracaine,Not covered,Not covered,Other advice
+G6PD,pegloticase,Another medicine; Other advice,Not covered,Another medicine
+G6PD,primaquine,Another medicine; Other advice,Not covered,Another medicine; Other advice
+G6PD,rasburicase,Another medicine; Other advice,Not covered,Another medicine
+G6PD,ropivacaine,Not covered,Not covered,Other advice
+G6PD,sodium nitrite,Not covered,Not covered,Another medicine; Other advice
+G6PD,sulfasalazine,Not covered,Not covered,Other advice
+G6PD,tafenoquine,Another medicine; Other advice,Not covered,Another medicine
+G6PD,tolazamide,Not covered,Not covered,Another medicine; Other advice
+G6PD,tolbutamide,Not covered,Not covered,Another medicine; Other advice
+G6PD,toluidine blue,Another medicine; Other advice,Not covered,Not covered
+G6PD,vitamin c,Not covered,Not covered,Dose; Other advice
+HLA-A,carbamazepine,Another medicine; Other advice,Another medicine; Other advice,Other advice
+HLA-B,abacavir,Another medicine,Another medicine,Another medicine
+HLA-B,allopurinol,Another medicine,Dose; Another medicine,Another medicine; Other advice
+HLA-B,carbamazepine,Another medicine; Other advice,Another medicine; Other advice,Another medicine
+HLA-B,flucloxacillin,Not covered,Another medicine; Other advice,Not covered
+HLA-B,fosphenytoin,Dose; Another medicine; Other advice,Not covered,Dose; Another medicine
+HLA-B,lamotrigine,Not covered,Another medicine; Other advice,Other advice
+HLA-B,oxcarbazepine,Another medicine; Other advice,Another medicine; Other advice,Another medicine; Other advice
+HLA-B,pazopanib,Not covered,Not covered,Other advice
+HLA-B,phenytoin,Dose; Another medicine; Other advice,Another medicine; Other advice,Dose; Another medicine
+IFNL3,peginterferon alfa-2a,Gene named only,Not covered,Not covered
+IFNL3,peginterferon alfa-2b,Gene named only,Not covered,Not covered
+IFNL3,ribavirin,Gene named only,Not covered,Not covered
+MT-RNR1,amikacin,Another medicine; Other advice,Not covered,Another medicine
+MT-RNR1,dibekacin,Another medicine; Other advice,Not covered,Not covered
+MT-RNR1,gentamicin,Another medicine; Other advice,Not covered,Another medicine
+MT-RNR1,kanamycin,Another medicine; Other advice,Not covered,Not covered
+MT-RNR1,neomycin,Another medicine; Other advice,Not covered,Another medicine
+MT-RNR1,netilmicin,Another medicine; Other advice,Not covered,Not covered
+MT-RNR1,paromomycin,Another medicine; Other advice,Not covered,Not covered
+MT-RNR1,plazomicin,Another medicine; Other advice,Not covered,Another medicine
+MT-RNR1,ribostamycin,Another medicine; Other advice,Not covered,Not covered
+MT-RNR1,streptomycin,Another medicine; Other advice,Not covered,Another medicine
+MT-RNR1,tobramycin,Another medicine; Other advice,Not covered,Another medicine
+NAT2,amifampridine,Not covered,Not covered,Dose; Other advice
+NAT2,amifampridine phosphate,Not covered,Not covered,Dose; Other advice
+NAT2,hydralazine,Dose,Not covered,Dose
+NAT2,isoniazid,Not covered,Not covered,Other advice
+NAT2,procainamide,Not covered,Not covered,Other advice
+NAT2,sulfamethoxazole / trimethoprim,Not covered,Not covered,Other advice
+NAT2,sulfasalazine,Not covered,Not covered,Other advice
+NUDT15,azathioprine,Dose; Another medicine; Other advice,Dose; Another medicine; Other advice,Dose; Another medicine
+NUDT15,mercaptopurine,Dose; Other advice,Dose; Another medicine; Other advice,Dose
+NUDT15,thioguanine,Dose; Other advice,Dose; Another medicine; Other advice,Dose
+PROC,avatrombopag,Not covered,Not covered,Gene named only
+PROC,ethinyl estradiol / norelgestromin,Not covered,Not covered,Gene named only
+PROC,lusutrombopag,Not covered,Not covered,Gene named only
+PROC,relugolix / estradiol / norethindrone acetate,Not covered,Not covered,Gene named only
+PROS1,avatrombopag,Not covered,Not covered,Gene named only
+PROS1,ethinyl estradiol / norelgestromin,Not covered,Not covered,Gene named only
+PROS1,lusutrombopag,Not covered,Not covered,Gene named only
+PROS1,relugolix / estradiol / norethindrone acetate,Not covered,Not covered,Gene named only
+RYR1,desflurane,Another medicine; Other advice,Not covered,Another medicine
+RYR1,enflurane,Another medicine; Other advice,Not covered,Not covered
+RYR1,halothane,Another medicine; Other advice,Not covered,Not covered
+RYR1,isoflurane,Another medicine; Other advice,Not covered,Another medicine
+RYR1,methoxyflurane,Another medicine; Other advice,Not covered,Not covered
+RYR1,sevoflurane,Another medicine; Other advice,Not covered,Another medicine
+RYR1,succinylcholine,Another medicine; Other advice,Not covered,Another medicine; Other advice
+SERPINC1,avatrombopag,Not covered,Not covered,Gene named only
+SERPINC1,eltrombopag,Not covered,Not covered,Gene named only
+SERPINC1,ethinyl estradiol / norelgestromin,Not covered,Not covered,Gene named only
+SERPINC1,lusutrombopag,Not covered,Not covered,Gene named only
+SERPINC1,relugolix / estradiol / norethindrone acetate,Not covered,Not covered,Gene named only
+SLCO1B1,atorvastatin,Dose; Another medicine,Dose; Another medicine; Other advice,No change flagged
+SLCO1B1,elagolix,Not covered,Not covered,No change flagged
+SLCO1B1,fluvastatin,Dose; Another medicine; Other advice,Not covered,Not covered
+SLCO1B1,lovastatin,Dose; Another medicine,Not covered,Not covered
+SLCO1B1,pitavastatin,Dose; Another medicine,Not covered,Not covered
+SLCO1B1,pravastatin,Dose; Another medicine; Other advice,Not covered,Not covered
+SLCO1B1,rosuvastatin,Dose; Another medicine; Other advice,Dose; Other advice,No change flagged
+SLCO1B1,simvastatin,Dose; Another medicine,Dose; Another medicine; Other advice,Other advice
+TPMT,azathioprine,Dose; Another medicine; Other advice,Dose; Another medicine; Other advice,Dose; Another medicine
+TPMT,mercaptopurine,Dose; Other advice,Dose; Another medicine; Other advice,Dose
+TPMT,thioguanine,Dose; Other advice,Dose; Another medicine; Other advice,Dose
+UGT1A1,atazanavir,Another medicine; Other advice,Another medicine; Other advice,Not covered
+UGT1A1,belinostat,Not covered,Not covered,Dose
+UGT1A1,dolutegravir,Not covered,Not covered,No change flagged
+UGT1A1,irinotecan,Not covered,Dose,Dose; Other advice
+UGT1A1,nilotinib,Not covered,Not covered,Other advice
+UGT1A1,pazopanib,Not covered,Not covered,Other advice
+UGT1A1,raltegravir,Not covered,Not covered,No change flagged
+UGT1A1,sacituzumab govitecan,Not covered,Other advice,Other advice
+UGT2B17,belzutifan,Not covered,Not covered,Gene named only
+VKORC1,acenocoumarol,Not covered,Dose,Not covered
+VKORC1,phenprocoumon,Not covered,Dose,Not covered
+VKORC1,warfarin,Dose,Dose,Dose; Other advice
